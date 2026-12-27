@@ -77,7 +77,6 @@ Never share your key file or your `.env` file. Git ignores both.
 
 - The Buy signal lost money in our tests. Do not trade on it.
 - Kalshi's own prices were more accurate than this model.
-- Kalshi's Developer Agreement limits sharing its data, so run your own copy instead of putting the dashboard on a public website.
 
 ## Credit
 
